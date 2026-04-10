@@ -1,0 +1,4 @@
+interface:
+  display_name: "Poe 长图导出"
+  short_description: "粘贴 Poe 预览链接，生成长图、分图或两者"
+  default_prompt: "把这个 Poe 预览链接导出成图片；如果没特别说明，就同时生成长图和分割图。"
